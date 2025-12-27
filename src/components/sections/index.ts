@@ -1,0 +1,11 @@
+export { HeroSection } from './HeroSection';
+export { ProblemSection } from './ProblemSection';
+export { SolutionSection } from './SolutionSection';
+export { HowItWorksSection } from './HowItWorksSection';
+export { MarketSection } from './MarketSection';
+export { CompetitionSection } from './CompetitionSection';
+export { EdgeSection } from './EdgeSection';
+export { BusinessModelSection } from './BusinessModelSection';
+export { RoadmapSection } from './RoadmapSection';
+export { AskSection } from './AskSection';
+export { NextStepsSection } from './NextStepsSection';
